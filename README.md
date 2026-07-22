@@ -61,7 +61,7 @@ MySQL is used for database connectivity in the JDBC-based applications.
 
 ## Author
 
-**Shreya Shirur**
+**Palak Raiyani**
 
 MCA Student  
 MIT World Peace University, Pune
