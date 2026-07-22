@@ -1,0 +1,9 @@
+# Build and compilation files
+build/
+bin/
+target/
+*.class
+
+# OS-generated files
+.DS_Store
+Thumbs.db
